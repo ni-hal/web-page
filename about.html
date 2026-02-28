@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - NikahNoor</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          gold: '#C9A96E',
+          'gold-light': '#E8D5B0',
+          'gold-dark': '#8B6914',
+          cream: '#FAF7F2',
+          dark: '#1A1410',
+          mid: '#3D2E1A',
+          text: '#4A3728',
+          muted: '#8C7560'
+        },
+        fontFamily: {
+          serif: ['Cormorant Garamond', 'serif'],
+          sans: ['DM Sans', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body class="bg-cream text-text font-sans">
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-16 py-5 bg-cream/95 backdrop-blur-sm border-b border-gold/20">
+  <div class="font-serif text-3xl font-semibold tracking-wide text-dark cursor-pointer">
+    Nikah<span class="text-gold">Noor</span>
+  </div>
+  <ul class="flex gap-9 list-none">
+    <li><a href="index2.html" class="text-xs font-medium tracking-widest uppercase text-text hover:text-gold border-b border-transparent hover:border-gold pb-1 transition cursor-pointer">Home</a></li>
+    <li><a href="about.html" class="text-xs font-medium tracking-widest uppercase text-gold border-b border-gold pb-1 cursor-pointer">About</a></li>
+    <li><a href="#" class="text-xs font-medium tracking-widest uppercase text-text hover:text-gold border-b border-transparent hover:border-gold pb-1 transition cursor-pointer">Contact</a></li>
+    <li><a href="#" class="text-xs font-medium tracking-widest uppercase text-text hover:text-gold border-b border-transparent hover:border-gold pb-1 transition cursor-pointer">Blog</a></li>
+  </ul>
+  <div class="flex items-center gap-4">
+    <button class="text-xs font-medium tracking-wide uppercase px-6 py-2.5 border border-gold text-gold bg-transparent hover:bg-gold hover:text-white transition">Sign In</button>
+    <button class="text-xs font-medium tracking-wide uppercase px-7 py-2.5 bg-gold text-white hover:bg-gold-dark transition">Register Free</button>
+  </div>
+</nav>
+
+<!-- BANNER -->
+
+
+<!-- FOOTER -->
+<footer class="bg-dark text-cream py-16 px-20">
+  <div class="grid grid-cols-4 gap-16 pb-12 border-b border-gold/15">
+    <div>
+      <div class="font-serif text-3xl font-semibold text-cream mb-4 cursor-pointer">
+        Nikah<span class="text-gold">Noor</span>
+      </div>
+      <p class="text-sm text-cream/40 leading-relaxed max-w-xs">
+        A sacred space for Muslims seeking marriage with intention, dignity, and trust in Allah's plan.
+      </p>
+    </div>
+    <div>
+      <div class="text-xs tracking-[2px] uppercase text-gold mb-5">Platform</div>
+      <ul class="flex flex-col gap-2.5 list-none">
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">How It Works</a></li>
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Success Stories</a></li>
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Pricing</a></li>
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Mobile App</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="text-xs tracking-[2px] uppercase text-gold mb-5">Company</div>
+      <ul class="flex flex-col gap-2.5 list-none">
+        <li><a href="about.html" class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">About Us</a></li>
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Blog</a></li>
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Careers</a></li>
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="text-xs tracking-[2px] uppercase text-gold mb-5">Legal</div>
+      <ul class="flex flex-col gap-2.5 list-none">
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Privacy Policy</a></li>
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Terms of Service</a></li>
+        <li><a class="text-sm text-cream/45 hover:text-gold transition cursor-pointer">Safety Tips</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="flex justify-between items-center pt-7">
+    <div class="text-xs text-cream/30">© 2025 NikahNoor. All rights reserved. Made with 💛 for the Ummah.</div>
+    <div class="flex gap-3">
+      <a class="w-9 h-9 border border-gold/20 flex items-center justify-center text-muted text-xs font-semibold hover:bg-gold hover:border-gold hover:text-white transition cursor-pointer">in</a>
+      <a class="w-9 h-9 border border-gold/20 flex items-center justify-center text-muted text-xs font-semibold hover:bg-gold hover:border-gold hover:text-white transition cursor-pointer">fb</a>
+      <a class="w-9 h-9 border border-gold/20 flex items-center justify-center text-muted text-xs font-semibold hover:bg-gold hover:border-gold hover:text-white transition cursor-pointer">ig</a>
+      <a class="w-9 h-9 border border-gold/20 flex items-center justify-center text-muted text-xs font-semibold hover:bg-gold hover:border-gold hover:text-white transition cursor-pointer">yt</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
